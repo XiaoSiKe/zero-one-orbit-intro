@@ -4,4 +4,4 @@
 
 在项目根目录运行 `npm run build:plugin` 可同步品牌样式并更新该包。该命令只生成文件，不会安装、启用或重启 DSH。
 
-公开版本见 [GitHub Releases](https://github.com/XiaoSiKe/zero-one-orbit-intro/releases)。当前为社员预览版，新版 DSH Desktop 实机验收尚未完成，桌面接入仍暂停。机制与适配状态见 [工程说明](../dsh-startup-screen/RIXIN.md)。
+公开版本见 [GitHub Releases](https://github.com/XiaoSiKe/zero-one-orbit-intro/releases)。当前为预览版，新版 DSH Desktop 实机验收尚未完成，桌面接入仍暂停。机制与适配状态见 [工程说明](../dsh-startup-screen/RIXIN.md)。

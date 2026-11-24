@@ -14,7 +14,7 @@ for (const speed of [0.5, 1, 3]) {
   const scheduled = new Map()
   const node = () => ({
     classList: { add(name) { if (name === 'dsu-on') glitch = now }, remove() {} },
-    setAttribute() {}, textContent: '零一 AI 日新社', offsetWidth: 1, hidden: false,
+    setAttribute() {}, textContent: '零一玩家', offsetWidth: 1, hidden: false,
   })
   const context = vm.createContext({
     C: { speed }, timers: [], waiters: [], skipped: false, finished: false,

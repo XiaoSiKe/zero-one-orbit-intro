@@ -6,7 +6,7 @@ import { spawnSync } from 'node:child_process';
 const workspace = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const plugin = join(workspace, 'dsh-startup-screen');
 const dist = join(workspace, 'dist');
-const marker = '\n/* === 零一 AI 日新社 · 品牌覆盖 === */\n';
+const marker = '\n/* === 零一玩家 · 品牌覆盖 === */\n';
 const runtimeFile = join(plugin, 'lib/splash.css');
 const [runtime, brand] = await Promise.all([
   readFile(runtimeFile, 'utf8'),

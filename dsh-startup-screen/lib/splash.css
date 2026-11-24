@@ -1103,7 +1103,7 @@
   #dsh-startup-root .dsu-scanline.dsu-go { animation: none; }
 }
 
-/* === 零一 AI 日新社 · 品牌覆盖 === */
+/* === 零一玩家 · 品牌覆盖 === */
 /* 零一品牌覆盖层：配色、品牌与机械仪表细节，保留上游主时间线。
    Logo 经同源本地资源路由加载，避免大段 data URI 阻塞样式解析。 */
 #dsh-startup-root {

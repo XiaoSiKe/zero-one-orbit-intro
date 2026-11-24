@@ -1,8 +1,8 @@
 # 零一·环轨启序
 
-**零一 AI 日新社专为社员制作的 DSH（DeepSeek Harness）开场动效。**
+**零一玩家制作的 DSH（DeepSeek Harness）开场动效。**
 
-近纯黑底板、原始银灰 Logo、双环归位、导轨锁定与机械音效，依次推进访问确认、身份核验和社员欢迎幕。
+近纯黑底板、原始银灰 Logo、双环归位、导轨锁定与机械音效，依次推进访问确认、身份核验和欢迎幕。
 
 完整截图、源码下载与项目入口见 [GitHub 项目首页](https://github.com/XiaoSiKe/zero-one-orbit-intro#readme)。
 
@@ -28,6 +28,6 @@ npm test
 
 ## 来源与许可
 
-基于 [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) 1.1.2（`060699e`）定制。保留 [MIT License © 沈宏宏](LICENSE)，社员品牌与机械环轨定制由零一 AI 日新社维护。
+基于 [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) 1.1.2（`060699e`）定制。保留 [MIT License © 沈宏宏](LICENSE)，社区品牌与机械环轨定制由零一玩家维护。
 
-上游原始功能与第三方素材权利声明完整保留在 [UPSTREAM.md](UPSTREAM.md)。第三方人声、音效和社团品牌标识不属于代码 MIT 许可的授权范围。
+上游原始功能与第三方素材权利声明完整保留在 [UPSTREAM.md](UPSTREAM.md)。第三方人声、音效和社区品牌标识不属于代码 MIT 许可的授权范围。

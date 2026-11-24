@@ -64,4 +64,4 @@ server.on('error', error => {
   console.error(error.code === 'EADDRINUSE' ? `端口 ${port} 已被占用。可直接打开已有预览，或用 PORT=其他端口启动。` : error.message);
   process.exitCode = 1;
 });
-server.listen(port, '127.0.0.1', () => console.log(`零一·环轨启序｜零一 AI 日新社：http://127.0.0.1:${server.address().port}/preview/rixin.html`));
+server.listen(port, '127.0.0.1', () => console.log(`零一·环轨启序｜零一玩家：http://127.0.0.1:${server.address().port}/preview/rixin.html`));

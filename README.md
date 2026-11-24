@@ -1,7 +1,7 @@
 <h1 align="center">⚙️ 零一·环轨启序</h1>
 
 <p align="center">
-  <strong>零一 AI 日新社 · 社员专属 DSH 开场动效</strong>
+  <strong>零一玩家｜01PLAYER · DSH 黑白机械环轨开场动效</strong>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Version-1.1.2--rixin.3-242424?style=flat-square" alt="已发布版本 1.1.2-rixin.3">
   <img src="https://img.shields.io/badge/Node.js-20%2B-242424?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js 20+">
-  <img src="https://img.shields.io/badge/DSH-%E7%A4%BE%E5%91%98%E9%A2%84%E8%A7%88%E7%89%88-242424?style=flat-square" alt="DSH 社员预览版">
+  <img src="https://img.shields.io/badge/DSH-%E9%A2%84%E8%A7%88%E7%89%88-242424?style=flat-square" alt="DSH 预览版">
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="materials/previews/rixin-opening.png" alt="零一·环轨启序：零一 AI 日新社品牌开场" width="960">
+  <img src="materials/previews/rixin-opening.png" alt="零一·环轨启序：零一玩家品牌开场" width="960">
 </p>
 
 ---
@@ -31,21 +31,21 @@
 
 ## 🎯 项目主旨
 
-**这是零一 AI 日新社专为社员制作的 DSH（DeepSeek Harness）开场动效，也是一份放进日常工具里的社团归属感。**
+「环轨启序」是零一玩家制作的 DeepSeek Harness（DSH）开场动效。银灰徽记亮起后，画面依次呈现访问确认、双环归位和机械锁定，最后进入欢迎幕。
 
-我们希望，社员每次打开 DSH 时，都能看见熟悉的社名与 Logo，想起身边还有一群一起学习、一起尝试的伙伴。从一个问题、一次尝试、一件作品开始，把对 AI 的好奇变成自己的实践。
+## 这里是「零一玩家｜01PLAYER」！
 
-从银灰徽记亮起，到访问确认、双环归位与机械锁定，再以社员欢迎幕收束——这段开场，承载着日新社共同的愿望：
-
-> **从零到一，让技术进步成为每个人的机会！**
+> **一个以大学生为主要群体、面向全社会开放的「AI 共创社区」！**
+> **我们把现实生活看作一个开放的世界游戏：「地球Online：零一玩家」，每个人都是自己故事的主角！**
+> **我们带着「玩家」的勇气与好奇心，在实践中不断探索与成长，完成自己的从零到一！**
 
 <a id="preview"></a>
 
 ## 🖼️ 动效一览
 
-| 🪪 社员身份 | ⚙️ 机械节奏 | 🔊 本地声音 |
+| 🪪 玩家身份 | ⚙️ 机械节奏 | 🔊 本地声音 |
 | :--- | :--- | :--- |
-| 原始银灰 Logo、社名与欢迎幕，呈现日新社共同的身份。 | 近纯黑底板、双环反向归位、导轨锁定与干净淡出。 | 机械音效与语音素材在本地播放，首次交互后解锁声音。 |
+| 原始银灰 Logo、社区名称与欢迎幕，呈现零一玩家共同的身份。 | 近纯黑底板、双环反向归位、导轨锁定与干净淡出。 | 机械音效与语音素材在本地播放，首次交互后解锁声音。 |
 
 <table>
   <tr>
@@ -53,7 +53,7 @@
     <th align="center">🛰️ 环轨核验</th>
   </tr>
   <tr>
-    <td width="50%"><img src="materials/previews/rixin-authorization.png" alt="零一·环轨启序：社员访问确认" width="100%"></td>
+    <td width="50%"><img src="materials/previews/rixin-authorization.png" alt="零一·环轨启序：访问确认" width="100%"></td>
     <td width="50%"><img src="materials/previews/rixin-verification.png" alt="零一·环轨启序：机械环轨核验" width="100%"></td>
   </tr>
 </table>
@@ -87,7 +87,7 @@ npm start
 
 仓库源码与 `dist/` 内的构建包为 `1.1.2-rixin.4`，接入目标是 DSH `0.2.2-rc.1`。
 
-前往 **[GitHub Releases →](https://github.com/XiaoSiKe/zero-one-orbit-intro/releases)** 下载社员预览版。
+前往 **[GitHub Releases →](https://github.com/XiaoSiKe/zero-one-orbit-intro/releases)** 下载预览版。
 
 | 📁 下载文件 | 📝 用途 |
 | :--- | :--- |
@@ -117,13 +117,13 @@ npm run build:plugin    # 生成 dist/ 下的插件包
 
 ## 📚 来源与许可
 
-基于 [沈宏宏的 dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) 1.1.2 二次开发，保留上游 Git 历史与 [MIT 许可](dsh-startup-screen/LICENSE)。零一 AI 日新社完成社员品牌与机械环轨动效定制。
+基于 [沈宏宏的 dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) 1.1.2 二次开发，保留上游 Git 历史与 [MIT 许可](dsh-startup-screen/LICENSE)。零一玩家完成品牌与机械环轨动效定制。
 
-第三方人声与音效沿用上游素材，权利说明见 [上游原始说明](dsh-startup-screen/UPSTREAM.md#免责声明) 与 [音频字段文档](dsh-startup-screen/AUDIO-FIELDS.md)。代码许可不覆盖第三方素材及社团品牌标识。
+第三方人声与音效沿用上游素材，权利说明见 [上游原始说明](dsh-startup-screen/UPSTREAM.md#免责声明) 与 [音频字段文档](dsh-startup-screen/AUDIO-FIELDS.md)。代码许可不覆盖第三方素材及社区品牌标识。
 
 ---
 
 <p align="center">
-  <strong>🌱 零一 AI 日新社</strong><br>
-  <sub>从零到一，让技术进步成为每个人的机会！</sub>
+  <strong>零一玩家｜01PLAYER</strong><br>
+  <sub>AI 共创社区</sub>
 </p>

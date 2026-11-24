@@ -3,7 +3,7 @@
 2026-10-28 发布截图，来自当前机械环轨版的实际浏览器画面：
 
 - [品牌开场](rixin-opening.png)
-- [社员访问确认](rixin-authorization.png)
+- [访问确认](rixin-authorization.png)
 - [机械环轨核验](rixin-verification.png)
 - [机械音效试听（不含旁白）](mechanical-sound-preview.wav)
 
