@@ -13,7 +13,7 @@ const [runtime, brand] = await Promise.all([
   readFile(join(plugin, 'rixin-brand.css'), 'utf8'),
 ]);
 if (runtime.split(marker).length !== 2) throw new Error('运行时品牌覆盖标记应恰好出现一次。');
-const logoReference = 'url("/dsh-startup/asset/rixin-logo.jpg")';
+const logoReference = 'url("/dsh-startup/asset/01player-symbol-white.svg")';
 if (brand.split(logoReference).length !== 2) throw new Error('品牌样式中的本地 Logo 路由应恰好出现一次。');
 const next = runtime.split(marker)[0] + marker + brand;
 if (next !== runtime) await writeFile(runtimeFile, next, 'utf8');

@@ -2,7 +2,7 @@
 
 **零一玩家制作的 DSH（DeepSeek Harness）开场动效。**
 
-近纯黑底板、原始银灰 Logo、双环归位、导轨锁定与机械音效，依次推进访问确认、身份核验和欢迎幕。
+近纯黑底板、正式黑白 Logo、双环归位、导轨锁定与机械音效，依次推进访问确认、身份核验和欢迎幕。
 
 完整截图、源码下载与项目入口见 [GitHub 项目首页](https://github.com/XiaoSiKe/zero-one-orbit-intro#readme)。
 

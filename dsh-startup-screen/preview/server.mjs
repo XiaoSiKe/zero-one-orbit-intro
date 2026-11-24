@@ -12,6 +12,7 @@ const types = {
   '.js': 'text/javascript; charset=utf-8',
   '.mjs': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.svg': 'image/svg+xml',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
   '.png': 'image/png',
@@ -41,7 +42,7 @@ const server = createServer(async (req, res) => {
   }
   if (pathname === '/dsh-startup/splash.js') pathname = '/lib/splash.js';
   else if (pathname === '/dsh-startup/splash.css') pathname = '/lib/splash.css';
-  else if (/^\/dsh-startup\/asset\/(?:[a-z0-9._-]+\.mp3|rixin-logo\.jpg)$/i.test(pathname)) pathname = '/lib/assets/' + pathname.split('/').pop();
+  else if (/^\/dsh-startup\/asset\/(?:[a-z0-9._-]+\.mp3|01player-(?:symbol|horizontal)-white\.svg)$/i.test(pathname)) pathname = '/lib/assets/' + pathname.split('/').pop();
   try {
     const candidate = resolve(root, '.' + pathname);
     if (!candidate.startsWith(root + sep)) { fail(403, 'Forbidden'); return; }

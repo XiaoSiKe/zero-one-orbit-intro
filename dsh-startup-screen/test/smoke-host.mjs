@@ -154,8 +154,8 @@ for (const f of ['line-1', 'line-2', 'line-3', 'line-4', 'line-5']) {
   check('真声素材 ' + f + '.mp3 -> 200', rr.statusCode === 200 && rr.body.length > 5000, rr.statusCode + ' ' + rr.body.length)
 }
 
-r = await call('prefix /dsh-startup/asset', 'GET', undefined, '/dsh-startup/asset/rixin-logo.jpg')
-check('Logo 独立资源 -> 200 + image/jpeg', r.statusCode === 200 && r.headers['Content-Type'] === 'image/jpeg')
+r = await call('prefix /dsh-startup/asset', 'GET', undefined, '/dsh-startup/asset/01player-symbol-white.svg')
+check('Logo 独立资源 -> 200 + image/svg+xml', r.statusCode === 200 && r.headers['Content-Type'] === 'image/svg+xml')
 r = await call('prefix /dsh-startup/asset', 'GET', undefined, '/dsh-startup/asset/other.jpg')
 check('不放宽任意图片文件访问 -> 404', r.statusCode === 404)
 

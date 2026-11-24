@@ -63,7 +63,7 @@ const DEFAULTS = {
   brand3b: 'OS',
   orgZh: '零一玩家',
   orgEn: '01PLAYER',
-  orgSub: '从零到一，让技术进步成为每个人的机会！',
+  orgSub: '让一切，从此刻发生！',
   welcomeBox: '零一玩家',
   footer: '零一玩家',
   accent: '#e5e5e5',
@@ -118,6 +118,7 @@ function normalize(input) {
       out[key] = value
     }
   }
+  if (out.orgSub === '从零到一，让技术进步成为每个人的机会！') out.orgSub = DEFAULTS.orgSub
   if (!String(out.identity).trim()) out.identity = DEFAULTS.identity
   if (!String(out.identityId).trim()) {
     out.identityId = String(out.identity).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 12)
@@ -328,7 +329,8 @@ function apply(ctx) {
       const prefix = ROUTE_BASE + '/asset/'
       if (!pathname.startsWith(prefix)) { res.writeHead(404); res.end(); return }
       const name = pathname.slice(prefix.length)
-      if ((!/^[a-z0-9._-]+\.mp3$/i.test(name) && name !== 'rixin-logo.jpg') || name.includes('..')) {
+      const logo = name === '01player-symbol-white.svg' || name === '01player-horizontal-white.svg'
+      if ((!logo && !/^[a-z0-9._-]+\.mp3$/i.test(name)) || name.includes('..')) {
         res.writeHead(404); res.end(); return
       }
       const file = path.join(PACKAGE_ROOT, 'lib', 'assets', name)
@@ -337,7 +339,7 @@ function apply(ctx) {
         res.writeHead(404); res.end(); return
       }
       res.writeHead(200, {
-        'Content-Type': name === 'rixin-logo.jpg' ? 'image/jpeg' : 'audio/mpeg',
+        'Content-Type': logo ? 'image/svg+xml' : 'audio/mpeg',
         'Cache-Control': 'public, max-age=86400',
         'Content-Length': String(bytes.length)
       })

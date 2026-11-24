@@ -46,7 +46,8 @@ try {
   for (const [path, type] of [
     ['/dsh-startup/splash.js', 'javascript'],
     ['/dsh-startup/splash.css', 'text/css'],
-    ['/dsh-startup/asset/rixin-logo.jpg', 'image/jpeg'],
+    ['/dsh-startup/asset/01player-symbol-white.svg', 'image/svg+xml'],
+    ['/dsh-startup/asset/01player-horizontal-white.svg', 'image/svg+xml'],
     ...['line-1', 'line-2', 'line-3', 'line-4', 'line-5', 'line-6', 'sfx-tick', 'sfx-ticks-run']
       .map(name => ['/dsh-startup/asset/' + name + '.mp3', 'audio/mpeg']),
   ]) {

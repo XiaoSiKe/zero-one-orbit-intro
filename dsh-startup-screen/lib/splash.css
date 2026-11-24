@@ -1110,7 +1110,7 @@
   /* 动效层不滚动，避免身份卡展开时滚动锚定把整屏画面推离视口。 */
   overflow: clip;
   overflow-anchor: none;
-  --rixin-logo: url("/dsh-startup/asset/rixin-logo.jpg");
+  --rixin-logo: url("/dsh-startup/asset/01player-symbol-white.svg");
   --rixin-reticle-size: min(54vw, 70vh, 960px);
   --rx-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --rx-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
@@ -1122,8 +1122,6 @@
   background: radial-gradient(122% 104% at 50% 42%, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%);
 }
 #dsh-startup-root.dsu-dark .dsu-grain { opacity: .018; }
-#dsh-startup-root .dsu-brand { padding-left: 108px; mix-blend-mode: screen; }
-#dsh-startup-root .dsu-brand::before,
 #dsh-startup-root .dsu-black-inner::before,
 #dsh-startup-root .dsu-w3::before,
 #dsh-startup-root .dsu-reticle::after {
@@ -1134,24 +1132,25 @@
   height: 122px;
   background: #fff;
   mask-image: var(--rixin-logo);
-  mask-mode: luminance;
-  mask-size: 230% auto;
-  mask-position: 50% 54%;
+  mask-mode: alpha;
+  mask-size: contain;
+  mask-position: center;
   mask-repeat: no-repeat;
 }
-#dsh-startup-root .dsu-brand::before {
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 84px;
-  height: 88px;
+#dsh-startup-root .dsu-brand-logo {
+  display: block;
+  width: 218px;
+  height: auto;
   opacity: 0;
   transform: translateX(-22px);
   transition: opacity 560ms cubic-bezier(0.16,0.84,0.24,1), transform 560ms cubic-bezier(0.16,0.84,0.24,1);
 }
-#dsh-startup-root .dsu-brand.dsu-in::before { opacity: 1; transform: none; }
-#dsh-startup-root .dsu-brand-1 { font-family: var(--dsu-zh); font-size: 24px; line-height: 1.2; }
-#dsh-startup-root .dsu-brand-2 { font-size: 12px; letter-spacing: .12em; margin-top: 7px; }
+#dsh-startup-root .dsu-brand.dsu-in .dsu-brand-logo { opacity: 1; transform: none; }
+#dsh-startup-root .dsu-brand-1,
+#dsh-startup-root .dsu-brand-2 { display: none; }
+#dsh-startup-root:not(.dsu-dark) .dsu-brand-logo { filter: invert(1); }
+#dsh-startup-root:not(.dsu-dark) .dsu-w3::before,
+#dsh-startup-root:not(.dsu-dark) .dsu-reticle::after { background: #000; }
 #dsh-startup-root .dsu-brand-3 { font-size: 20px; margin-top: 5px; }
 #dsh-startup-root .dsu-black-inner::before {
   width: clamp(150px, 20vw, 210px);
@@ -1186,9 +1185,6 @@
   from { opacity: 0; transform: translateX(-50%) scale(1.18); }
   to { opacity: .6; transform: translateX(-50%) scale(1); }
 }
-/* 开场、终幕换成社团原图；第三步 svgWhale 与描线动作原样保留。 */
-#dsh-startup-root .dsu-black .dsu-whale,
-#dsh-startup-root .dsu-w3 svg { display: none; }
 #dsh-startup-root .dsu-w3::before { width: 92px; height: 96px; }
 #dsh-startup-root .dsu-black-zh { font-size: clamp(28px, 4.3vw, 48px); font-weight: 900; -webkit-text-stroke: .35px currentColor; letter-spacing: .12em; text-indent: .12em; }
 #dsh-startup-root .dsu-black-en { font-size: clamp(26px, 3.5vw, 38px); font-weight: 900; -webkit-text-stroke: .25px currentColor; }
@@ -1564,10 +1560,8 @@
 }
 @media (max-width: 640px) {
   #dsh-startup-root { --rixin-reticle-size: min(90vw, 62vh); }
-  #dsh-startup-root .dsu-brand { left: 24px; top: 28px; padding-left: 66px; }
-  #dsh-startup-root .dsu-brand::before { width: 52px; height: 56px; }
-  #dsh-startup-root .dsu-brand-1 { font-size: 17px; }
-  #dsh-startup-root .dsu-brand-2 { font-size: 9px; }
+  #dsh-startup-root .dsu-brand { left: 24px; top: 28px; }
+  #dsh-startup-root .dsu-brand-logo { width: 180px; }
   #dsh-startup-root .dsu-brand-3 { font-size: 16px; }
   #dsh-startup-root .dsu-skip { right: 20px; top: 32px; }
   #dsh-startup-root .dsu-meta { left: 24px; top: 140px; }
@@ -1598,7 +1592,6 @@
   #dsh-startup-root .dsu-black-sub { margin-top: 24px; font-size: 17px; letter-spacing: .04em; text-indent: .04em; }
 }
 @media (max-width: 360px) {
-  #dsh-startup-root .dsu-brand { left: 20px; padding-left: 60px; }
-  #dsh-startup-root .dsu-brand-1 { font-size: 15px; }
+  #dsh-startup-root .dsu-brand { left: 20px; }
   #dsh-startup-root .dsu-skip { right: 12px; padding: 10px 9px; font-size: 10px; }
 }

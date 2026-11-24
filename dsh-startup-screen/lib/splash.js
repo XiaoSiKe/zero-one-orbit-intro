@@ -28,7 +28,8 @@
   }
 
   /* ── DeepSeek 官方鲸鱼标识（取自 DSH 自带 favicon.svg 的路径数据）──────── */
-  var WHALE_PATH =
+  // Path and transform from the official 01PLAYER independent Logo.
+  var PLAYER_SYMBOL_PATH = 'M24 0 H151 C156 0 158 3 154 7 L133.5 27.5 Q130.5 30.5 126.5 30.5 H43.5 A12 12 0 0 0 31.5 42.5 V133.5 A12 12 0 0 0 43.5 145.5 H132.5 A12 12 0 0 0 144.5 133.5 V82 Q144.5 74.87 140 76.6 L100.35 91.84 Q96.8 93.2 99.6 90.4 L185 5 C186.1 3.9 187 4.25 186.22 5.45 C178 18 176 24 176 42 V152 A24 24 0 0 1 152 176 H24 A24 24 0 0 1 0 152 V24 A24 24 0 0 1 24 0 Z'
     'M48.8354 10.0479C48.3232 9.79199 48.1025 10.2798 47.8032 10.5278C47.7007 10.6079 ' +
     '47.6143 10.7119 47.5273 10.8076C46.7793 11.624 45.9048 12.1597 44.7622 12.0957C43.0923 ' +
     '12 41.666 12.5356 40.4058 13.8398C40.1377 12.2319 39.2476 11.272 37.8926 10.6558C37.1836 ' +
@@ -101,7 +102,7 @@
     brand3b: 'OS',
     orgZh: '零一玩家',
     orgEn: '01PLAYER',
-    orgSub: '从零到一，让技术进步成为每个人的机会！',
+    orgSub: '让一切，从此刻发生！',
     welcomeBox: '零一玩家',
     footer: '零一玩家',
     accent: '#e5e5e5',
@@ -464,14 +465,15 @@
     return n
   }
 
-  function svgWhale(cls) {
+  function playerSymbol() {
     var ns = 'http://www.w3.org/2000/svg'
     var svg = document.createElementNS(ns, 'svg')
-    svg.setAttribute('viewBox', '0 0 50 50')
+    svg.setAttribute('viewBox', '0 0 256 256')
+    svg.setAttribute('fill', 'currentColor')
     svg.setAttribute('aria-hidden', 'true')
-    if (cls) svg.setAttribute('class', cls)
     var p = document.createElementNS(ns, 'path')
-    p.setAttribute('d', WHALE_PATH)
+    p.setAttribute('d', PLAYER_SYMBOL_PATH)
+    p.setAttribute('transform', 'translate(12.96606457 8.92792000) scale(0.92) translate(44.75 46) scale(0.923)')
     p.setAttribute('fill-rule', 'nonzero')
     svg.appendChild(p)
     return svg
@@ -546,6 +548,7 @@
     '</div>' +
     '<div class="dsu-wash"></div>' +
     '<header class="dsu-brand">' +
+      '<img class="dsu-brand-logo" src="/dsh-startup/asset/01player-horizontal-white.svg" alt="零一玩家｜01PLAYER">' +
       '<div class="dsu-brand-1"></div><div class="dsu-brand-2"></div>' +
       '<div class="dsu-brand-3"><b></b><span></span></div>' +
     '</header>' +
@@ -675,8 +678,6 @@
 
   ;(function blackStage() {
     var inner = ui.blackInner
-    var whale = svgWhale('dsu-whale')
-    inner.appendChild(whale)
     inner.appendChild(el('div', 'dsu-black-zh', C.orgZh))
     var en = el('div', 'dsu-black-en', C.orgEn)
     inner.appendChild(en)
@@ -685,13 +686,11 @@
   })()
 
   ;(function logoStage() {
-    ui.logo.appendChild(svgWhale())
-    ui.logo.appendChild(el('div', 'dsu-logolabel', 'D E E P S E E K'))
+    ui.logo.appendChild(playerSymbol())
   })()
 
   ;(function welcomeLogo() {
-    ui.w3.appendChild(svgWhale())
-    ui.w3.appendChild(el('span', 'dsu-w3label', '从零到一，让技术进步成为每个人的机会！'))
+    ui.w3.appendChild(el('span', 'dsu-w3label', C.orgSub))
   })()
 
   ;(function watermark() {
